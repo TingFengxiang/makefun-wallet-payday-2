@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""The wallet speaks the day after payday."""
+"""Payday plus one day: the wallet files its complaint."""
 
-OPENING = "You held my whole salary for six hours;"
-DAMAGE = "then rent took half, the Steam winter sale took $47.99,"
-CLOSING = "and now you are asking me to survive on the coins you swore were for emergencies."
+SALARY = "You held my whole salary for six hours;"
+RENT_AND_SALE = "then rent took half, the Steam winter sale took $47.99,"
+EMERGENCY_COINS = "and now you are asking me to survive on the coins you swore were for emergencies."
 
 
-def wallet_line():
-    return " ".join((OPENING, DAMAGE, CLOSING))
+def complaint():
+    parts = (SALARY, RENT_AND_SALE, EMERGENCY_COINS)
+    return " ".join(parts)
 
 
 if __name__ == "__main__":
-    print(wallet_line())
+    print(complaint())
